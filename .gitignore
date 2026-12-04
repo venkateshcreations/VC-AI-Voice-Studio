@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Build artifacts
+frontend/dist/
+backend/build/
+backend/dist/
+dist-installer/
+*.spec
+
+# Local runtime data & models
+.vc_studio_data/
+*.db
+*.sqlite
+*.onnx
+*.bin
+*.wav
+*.mp3
+*.flac
+
+# Unoptimized 6.9MB source renders (WebP versions are committed for GitHub Pages)
+webpage/images/G*.png
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

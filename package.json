@@ -1,0 +1,59 @@
+{
+  "name": "vc-ai-voice-studio",
+  "version": "1.0.0",
+  "description": "VC - AI Voice Studio: Your Private AI Voice Generation Studio (100% offline Windows desktop app)",
+  "main": "electron/main.js",
+  "license": "MIT",
+  "scripts": {
+    "dev:frontend": "npm --prefix frontend run dev",
+    "dev:backend": "python -m uvicorn app.main:app --host 127.0.0.1 --port 8765 --app-dir backend",
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\" \"wait-on http://127.0.0.1:5173 && cross-env VITE_DEV_SERVER_URL=http://127.0.0.1:5173 electron .\"",
+    "build:frontend": "npm --prefix frontend run build",
+    "dist:win": "npm run build:frontend && electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0",
+    "cross-env": "^7.0.3",
+    "electron": "^33.2.0",
+    "electron-builder": "^25.1.8",
+    "wait-on": "^8.0.1"
+  },
+  "build": {
+    "appId": "com.vc.aivoicestudio",
+    "productName": "VC - AI Voice Studio",
+    "directories": {
+      "output": "dist-installer"
+    },
+    "files": [
+      "electron/**/*",
+      "frontend/dist/**/*",
+      "assets/**/*",
+      "package.json"
+    ],
+    "extraResources": [
+      {
+        "from": "backend/dist/vc-voice-engine",
+        "to": "backend",
+        "filter": ["**/*"]
+      }
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": ["x64"]
+        }
+      ],
+      "icon": "assets/icon.ico"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "VC - AI Voice Studio",
+      "uninstallDisplayName": "VC - AI Voice Studio",
+      "license": "LICENSE"
+    }
+  }
+}

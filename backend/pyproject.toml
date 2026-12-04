@@ -1,0 +1,26 @@
+[project]
+name = "vc-ai-voice-studio-backend"
+version = "1.0.0"
+description = "Local Python AI engine for VC - AI Voice Studio (Kokoro TTS, Ollama, Whisper)"
+readme = "../README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+    "pydantic>=2.0.0",
+    "pydantic-settings>=2.0.0",
+    "aiosqlite>=0.20.0",
+    "httpx>=0.27.0",
+    "kokoro-onnx>=0.6.1",
+    "onnxruntime>=1.19.0",
+    "soundfile>=0.12.1",
+    "numpy>=1.26.0",
+    "av>=12.0.0",
+    "faster-whisper>=1.0.0",
+    "python-multipart>=0.0.9",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]

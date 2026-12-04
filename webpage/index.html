@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <title>VC - AI Voice Studio | Your Private AI Voice Generation Studio</title>
+    <meta
+      name="description"
+      content="Free, open-source, 100% offline Windows desktop AI Text-to-Speech and Prompt-to-Speech studio powered by Kokoro ONNX, Ollama, and Whisper."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Navbar -->
+    <header class="navbar">
+      <div class="container nav-inner">
+        <a href="#" class="brand">
+          <img src="logo.png" alt="VC - AI Voice Studio Logo" />
+          <span>VC - AI Voice Studio</span>
+        </a>
+
+        <nav class="nav-links">
+          <a href="#features">Features</a>
+          <a href="#screenshots">Screenshots</a>
+          <a href="#architecture">Architecture</a>
+          <a href="#download">Download</a>
+        </nav>
+
+        <div class="nav-actions">
+          <a
+            class="btn btn-sm"
+            href="https://github.com/venkateshcreations/VC-AI-Voice-Studio"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub Repo
+          </a>
+          <a
+            class="btn btn-primary btn-sm"
+            href="https://github.com/venkateshcreations/VC-AI-Voice-Studio/releases"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Download
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Hero with 3D Parallax -->
+    <section class="parallax-section hero">
+      <div
+        class="parallax-bg"
+        data-speed="0.25"
+        style="background-image: url('images/G1.webp');"
+      ></div>
+      <div class="parallax-overlay"></div>
+
+      <div class="container hero-content">
+        <div class="pill">100% Offline · Open Source · MIT License · Windows 10/11</div>
+        <h1>
+          Your Private <span class="gradient-text">AI Voice Generation</span> Studio.
+        </h1>
+        <p class="hero-sub">
+          Convert unlimited text into natural human-like speech, cast voices from natural-language
+          prompts, and export studio-grade WAV, MP3, or FLAC — running completely locally on your PC.
+        </p>
+
+        <div class="hero-cta">
+          <a
+            class="btn btn-primary"
+            href="https://github.com/venkateshcreations/VC-AI-Voice-Studio"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Get It on GitHub
+          </a>
+          <a class="btn" href="#screenshots">Explore Interface</a>
+        </div>
+
+        <div class="hero-shot">
+          <img src="images/dashboard.png" alt="VC - AI Voice Studio Dashboard" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Privacy Strip -->
+    <section class="strip">
+      <div class="container strip-grid">
+        <div class="strip-item">
+          <strong>Zero Cloud</strong>
+          <span>Runs 100% on your computer</span>
+        </div>
+        <div class="strip-item">
+          <strong>Zero API Keys</strong>
+          <span>No accounts, logins, or subscriptions</span>
+        </div>
+        <div class="strip-item">
+          <strong>54 Local Voices</strong>
+          <span>Kokoro v1.0 ONNX across 8 languages</span>
+        </div>
+        <div class="strip-item">
+          <strong>Unlimited Audio</strong>
+          <span>No character caps or watermarks</span>
+        </div>
+        <div class="strip-item">
+          <strong>Zero Telemetry</strong>
+          <span>No tracking, analytics, or ads</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section with 3D Parallax -->
+    <section id="features" class="parallax-section section">
+      <div
+        class="parallax-bg"
+        data-speed="0.2"
+        style="background-image: url('images/G2.webp');"
+      ></div>
+      <div class="parallax-overlay"></div>
+
+      <div class="container">
+        <div class="section-head">
+          <h2>Everything You Need for Local Voice Production</h2>
+          <p>
+            Designed for creators, educators, developers, and storytellers who want commercial-grade
+            voice tools without cloud lock-in.
+          </p>
+        </div>
+
+        <div class="grid-3">
+          <div class="card">
+            <div class="icon-badge c-indigo">🎙</div>
+            <h3>Kokoro ONNX Text-to-Speech</h3>
+            <p>
+              Enter or paste unlimited text. Automatic paragraph-preserving chunking synthesizes
+              long documents seamlessly without silent truncation.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon-badge c-amber">✨</div>
+            <h3>Prompt-to-Speech (Ollama)</h3>
+            <p>
+              Describe the narrator you want in plain English. Local Ollama matches the closest
+              Kokoro voice and pacing with honest capability notes.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon-badge c-cyan">🎧</div>
+            <h3>Studio Player &amp; Multi-Export</h3>
+            <p>
+              Interactive waveform seek, speed &amp; volume controls, individual chunk export, and
+              high-quality WAV, MP3, and FLAC output.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon-badge c-violet">🪄</div>
+            <h3>AI Script Enhancement</h3>
+            <p>
+              Use Ollama to polish grammar, convert articles into YouTube or audiobook scripts, and
+              improve punctuation—with preview before applying.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon-badge c-emerald">📚</div>
+            <h3>Voice Library &amp; Comparison</h3>
+            <p>
+              Filter 54 voices by language, accent, and gender. Favorite your go-to voices and
+              compare multiple voices side-by-side on your script.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="icon-badge c-rose">📁</div>
+            <h3>Projects, Batch &amp; Whisper</h3>
+            <p>
+              Save and reopen projects in local SQLite, batch-convert multiple <code>.txt</code>
+              files, or transcribe audio into text with local Whisper.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Screenshot Showcase -->
+    <section id="screenshots" class="parallax-section section" style="background: var(--bg-2);">
+      <div
+        class="parallax-bg"
+        data-speed="0.18"
+        style="background-image: url('images/G4.webp');"
+      ></div>
+      <div class="parallax-overlay"></div>
+
+      <div class="container">
+        <div class="section-head">
+          <h2>Designed for Focus — Dark &amp; Light Themes</h2>
+          <p>
+            A clean, distraction-free studio workspace with one-click theme switching and
+            Adobe-inspired typography.
+          </p>
+        </div>
+
+        <div class="gallery-tabs">
+          <button class="tab-btn active" data-shot="dashboard">Dashboard (Dark)</button>
+          <button class="tab-btn" data-shot="dashboard_light">Dashboard (Light)</button>
+          <button class="tab-btn" data-shot="tts">Text to Speech</button>
+          <button class="tab-btn" data-shot="voices">Voice Library</button>
+          <button class="tab-btn" data-shot="models">Model Manager</button>
+          <button class="tab-btn" data-shot="settings">Settings</button>
+          <button class="tab-btn" data-shot="about">About</button>
+        </div>
+
+        <div class="gallery-frame">
+          <img id="gallery-img" src="images/dashboard.png" alt="VC - AI Voice Studio Screenshot" />
+        </div>
+        <p id="gallery-caption" class="gallery-caption">
+          Dashboard (Dark Theme) — Live Kokoro TTS, Ollama LLM, and Workspace overview.
+        </p>
+      </div>
+    </section>
+
+    <!-- Architecture & Flexibilities -->
+    <section id="architecture" class="parallax-section section">
+      <div
+        class="parallax-bg"
+        data-speed="0.22"
+        style="background-image: url('images/G3.webp');"
+      ></div>
+      <div class="parallax-overlay"></div>
+
+      <div class="container">
+        <div class="section-head">
+          <h2>Open, Modular, Local-First Architecture</h2>
+          <p>
+            Built with proven open-source technologies and transparent model licensing.
+          </p>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <h3>Desktop &amp; Local AI Stack</h3>
+            <p style="margin-bottom: 12px;">
+              Electron automatically manages the bundled local Python FastAPI engine on
+              <code>127.0.0.1</code>—no terminal or manual server setup needed for end users.
+            </p>
+            <ul style="margin: 0; padding-left: 18px; color: var(--text-muted); font-size: 14px;">
+              <li><strong>TTS Engine:</strong> Kokoro v1.0 ONNX (Apache-2.0)</li>
+              <li><strong>Local LLM:</strong> Ollama (Prompt-to-Speech &amp; Script Enhance)</li>
+              <li><strong>Speech-to-Text:</strong> Optional faster-whisper (MIT)</li>
+              <li><strong>Audio Encoding:</strong> soundfile (WAV/FLAC) &amp; PyAV (MP3)</li>
+              <li><strong>Storage:</strong> Local SQLite &amp; JSON settings</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>8 Built-In Studio Presets</h3>
+            <p style="margin-bottom: 12px;">
+              Every preset maps strictly to real, supported Kokoro parameters (voice, speed,
+              sentence pause, and clause pause):
+            </p>
+            <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+              <span class="pill" style="margin: 0;">YouTube Narration</span>
+              <span class="pill" style="margin: 0;">Documentary</span>
+              <span class="pill" style="margin: 0;">Audiobook</span>
+              <span class="pill" style="margin: 0;">Educational</span>
+              <span class="pill" style="margin: 0;">Podcast</span>
+              <span class="pill" style="margin: 0;">Corporate</span>
+              <span class="pill" style="margin: 0;">Storytelling</span>
+              <span class="pill" style="margin: 0;">Casual Conversation</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Download & GitHub Repo Section -->
+    <section id="download" class="parallax-section section" style="background: var(--bg-2);">
+      <div
+        class="parallax-bg"
+        data-speed="0.2"
+        style="background-image: url('images/G5.webp');"
+      ></div>
+      <div class="parallax-overlay"></div>
+
+      <div class="container">
+        <div class="section-head">
+          <h2>Download &amp; Contribute on GitHub</h2>
+          <p>
+            Free and open-source under the MIT License. Download the Windows installer or clone the
+            repository to build from source.
+          </p>
+        </div>
+
+        <div class="card" style="max-width: 780px; margin: 0 auto; position: relative; z-index: 2;">
+          <div
+            style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;"
+          >
+            <div>
+              <h3 style="margin: 0 0 4px;">VC - AI Voice Studio v1.0.0 (Windows x64)</h3>
+              <p style="margin: 0; font-size: 13.5px;">
+                Repository:
+                <a
+                  href="https://github.com/venkateshcreations/VC-AI-Voice-Studio"
+                  target="_blank"
+                  rel="noreferrer"
+                  style="color: #a5b4fc; text-decoration: underline;"
+                >
+                  https://github.com/venkateshcreations/VC-AI-Voice-Studio
+                </a>
+              </p>
+            </div>
+            <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+              <a
+                class="btn btn-primary"
+                href="https://github.com/venkateshcreations/VC-AI-Voice-Studio/releases"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Download Releases
+              </a>
+              <a
+                class="btn"
+                href="https://github.com/venkateshcreations/VC-AI-Voice-Studio"
+                target="_blank"
+                rel="noreferrer"
+              >
+                View Source
+              </a>
+            </div>
+          </div>
+
+          <pre class="code-box">git clone https://github.com/venkateshcreations/VC-AI-Voice-Studio.git
+cd VC-AI-Voice-Studio
+pip install -r backend/requirements.txt
+npm install && npm --prefix frontend install
+npm run dev</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer-inner">
+        <div>
+          <strong>VC - AI Voice Studio</strong> · Open Source (MIT License)
+        </div>
+        <div>
+          Created by
+          <a
+            class="link"
+            href="https://venkateshcreations.github.io/portfolio/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            Venkatesh Ammireddy
+          </a>
+          (Creative UX Director · AI-Native UX Architect · Design Director)
+        </div>
+        <div>
+          <a
+            class="link"
+            href="https://github.com/venkateshcreations/VC-AI-Voice-Studio"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub Repository
+          </a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
